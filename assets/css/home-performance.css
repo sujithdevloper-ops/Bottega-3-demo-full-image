@@ -11,7 +11,7 @@
 }
 .bottega-home-page .hero-title-brand {
     font-family: 'Playfair Display', 'Bodoni Moda', 'ambroise-francois-std', 'Cormorant Garamond', Didot, serif;
-    font-size: clamp(64px, 13.5vw, 205px);
+    font-size: clamp(54px, 9.2vw, 148px);
     font-weight: 700;
     letter-spacing: -0.015em;
     text-transform: none;
@@ -25,16 +25,16 @@
 }
 .bottega-home-page .hero-title-tagline {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    font-size: clamp(13px, 2.1vw, 30px);
+    font-size: clamp(10px, 1.35vw, 20px);
     font-weight: 600;
     line-height: 1.2;
-    letter-spacing: clamp(0.24em, 0.65vw, 0.42em);
+    letter-spacing: clamp(0.24em, 0.55vw, 0.4em);
     color: #ffffff;
     text-transform: uppercase;
     text-shadow: 0 3px 20px rgba(0, 0, 0, 0.55);
-    margin-top: clamp(8px, 1.4vw, 20px);
+    margin-top: clamp(6px, 0.9vw, 14px);
     display: block;
-    padding-left: clamp(0.24em, 0.65vw, 0.42em);
+    padding-left: clamp(0.24em, 0.55vw, 0.4em);
     white-space: nowrap;
 }
 html.bottega-home-document { scrollbar-gutter: stable; }
