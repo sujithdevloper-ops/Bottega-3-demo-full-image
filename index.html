@@ -10,14 +10,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://use.typekit.net" crossorigin>
     <link rel="stylesheet" href="https://use.typekit.net/pig8glj.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="assets/css/style.css">
 <link rel="preload" as="image" href="assets/images/hero/owga-hero.jpg" fetchpriority="high">
-<style>html.is-intro-loading:not(.intro-fonts-ready) .intro-loader-watermark{visibility:hidden}</style>
-<link rel="stylesheet" href="assets/css/home-performance.css?v=31">
+<style>html.is-intro-loading:not(.intro-fonts-ready) .intro-loader-watermark,html.is-intro-loading:not(.intro-fonts-ready) .intro-loader-tagline{visibility:hidden}</style>
+<link rel="stylesheet" href="assets/css/home-performance.css?v=32">
 <link rel="stylesheet" href="assets/css/hero-overlays.css?v=3">
-<link rel="stylesheet" href="assets/css/home-mobile.css?v=8">
+<link rel="stylesheet" href="assets/css/home-mobile.css?v=9">
 <noscript><style>#bottega-intro-loader{display:none}html.is-intro-loading{overflow:auto;overscroll-behavior:auto}html.is-intro-loading body{position:static;height:auto;overflow:visible;touch-action:auto}</style></noscript>
 <script>
 // Release the page if the main script cannot load or the opening fails.
@@ -41,7 +41,10 @@ window.bottegaIntroWatchdog = setTimeout(function () {
     <!-- Centered logo, studio name, and progress bar. -->
     <div class="intro-loader-content">
         <img src="assets/images/bottega_black_logo.png" alt="Bottega Studio" class="intro-loader-logo">
-        <div class="intro-loader-watermark">Bottega</div>
+        <div class="intro-loader-brand-lockup">
+            <div class="intro-loader-watermark">BOTTEGA</div>
+            <div class="intro-loader-tagline">THE DESIGN STUDIO</div>
+        </div>
         <div class="intro-loader-bar">
             <div class="intro-loader-progress"></div>
         </div>
@@ -124,7 +127,7 @@ window.bottegaIntroWatchdog = setTimeout(function () {
         <div class="bottega-hero-center-typography">
             <div class="hero-title-main-wrap">
                 <h1 class="hero-title-heading" aria-label="Bottega The Design Studio">
-                    <span class="hero-title-brand">Bottega</span>
+                    <span class="hero-title-brand">BOTTEGA</span>
                     <span class="hero-title-tagline">THE DESIGN STUDIO</span>
                 </h1>
             </div>
@@ -153,7 +156,7 @@ window.bottegaIntroWatchdog = setTimeout(function () {
 
 
 <script id="hero-slide-data" type="application/json">[{"img": "assets/images/hero/owga-hero.jpg", "projectName": "", "hotspots": []}]</script>
-<script src="assets/js/home.js?v=15" defer></script>
+<script src="assets/js/home.js?v=16" defer></script>
 <script src="assets/js/home-scroll.js?v=2" defer></script>
 <script src="assets/js/mobile-menu.js?v=2" defer></script>
 </body>

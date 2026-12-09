@@ -143,10 +143,8 @@
     }
     // Load the actual lettering before revealing text or starting the arch.
     const fontsReady = document.fonts ? Promise.all([
-        document.fonts.load('400 48px "Pinyon Script"', 'Bottega'),
-        document.fonts.load(document.documentElement.classList.contains('fastelar-preview') ?
-            '400 96px "Fastelar Preview"' : '400 96px "ambroise-francois-std"', 'BOTTEGA THE DESIGN'),
-        document.fonts.load('400 64px "sloop-script-three"', 'Studio')
+        document.fonts.load('400 84px "Cinzel"', 'BOTTEGA'),
+        document.fonts.load('400 24px "Cinzel"', 'THE DESIGN STUDIO')
     ]).catch(() => {}) : Promise.resolve();
     const letteringReady = fontsReady.then(() => {
         document.documentElement.classList.add('intro-fonts-ready');

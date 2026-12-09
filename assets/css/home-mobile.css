@@ -16,16 +16,19 @@
     }
     .bottega-home-page .hero-title-main-wrap { width: 100%; margin: 0; }
     .bottega-home-page .hero-title-brand {
-        font-family: 'Playfair Display', 'Bodoni Moda', 'ambroise-francois-std', serif;
-        font-size: clamp(52px, 18vw, 110px); line-height: .94;
-        font-weight: 700;
-        letter-spacing: -.015em; text-transform: none; white-space: nowrap; max-width: none;
+        font-family: 'Cinzel', 'Cormorant Garamond', serif;
+        font-size: clamp(28px, 9.2vw, 62px); line-height: 1.04;
+        font-weight: 400;
+        letter-spacing: 0.2em; padding-left: 0.2em;
+        text-transform: uppercase; white-space: nowrap; max-width: none;
     }
     .bottega-home-page .hero-title-tagline {
-        font-size: clamp(11px, 3.4vw, 20px);
-        letter-spacing: clamp(0.18em, 0.5vw, 0.32em);
-        margin-top: 10px;
-        padding-left: clamp(0.18em, 0.5vw, 0.32em);
+        font-family: 'Cinzel', 'Cormorant Garamond', serif;
+        font-size: clamp(9px, 2.5vw, 16px);
+        font-weight: 400;
+        letter-spacing: clamp(0.22em, 0.45vw, 0.34em);
+        margin-top: 8px;
+        padding-left: clamp(0.22em, 0.45vw, 0.34em);
         white-space: nowrap;
     }
     .bottega-home-page .hero-corner-branches { height: 100%; }
@@ -45,7 +48,8 @@
     .bottega-home-page .hero-slider-dot.active { flex-grow: 1.5; }
     .bottega-home-page .bottega-intro-loader,
     .bottega-home-page .arch-reveal-svg { height: 100vh; height: 100svh; }
-    .bottega-home-page .intro-loader-watermark { font-size: clamp(80px, 24vw, 180px); }
+    .bottega-home-page .intro-loader-content .intro-loader-watermark { font-size: clamp(28px, 8.8vw, 62px); letter-spacing: 0.2em; padding-left: 0.2em; }
+    .bottega-home-page .intro-loader-content .intro-loader-tagline { font-size: clamp(9px, 2.3vw, 15px); letter-spacing: 0.26em; padding-left: 0.26em; }
     .bottega-home-page .intro-loader-logo { max-width: 180px; height: 42px; }
     .bottega-home-page .home-bottom-inner { justify-content: center; text-align: center; gap: 16px; }
     .bottega-home-page .home-social-links { flex-wrap: wrap; justify-content: center; gap: 14px; }
