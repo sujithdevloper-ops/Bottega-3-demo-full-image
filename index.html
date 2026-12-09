@@ -13,9 +13,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="assets/css/style.css">
-<link rel="preload" as="image" href="assets/images/hero/owga-hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/images/hero/owga-hero.jpg?v=3" fetchpriority="high">
 <style>html.is-intro-loading:not(.intro-fonts-ready) .intro-loader-watermark,html.is-intro-loading:not(.intro-fonts-ready) .intro-loader-tagline{visibility:hidden}</style>
-<link rel="stylesheet" href="assets/css/home-performance.css?v=32">
+<link rel="stylesheet" href="assets/css/home-performance.css?v=34">
 <link rel="stylesheet" href="assets/css/hero-overlays.css?v=3">
 <link rel="stylesheet" href="assets/css/home-mobile.css?v=9">
 <noscript><style>#bottega-intro-loader{display:none}html.is-intro-loading{overflow:auto;overscroll-behavior:auto}html.is-intro-loading body{position:static;height:auto;overflow:visible;touch-action:auto}</style></noscript>
@@ -116,7 +116,7 @@ window.bottegaIntroWatchdog = setTimeout(function () {
          1. HERO SECTION WITH TYPEWRITER EFFECT & ATMOSPHERE TOGGLE
     ====================================================== -->
     <section class="bottega-hero-section">
-        <div id="hero-bg" class="bottega-hero-bg hero-bg-layer" style="background-image: url('assets/images/hero/owga-hero.jpg'); opacity: 1; z-index: 1;"></div>
+        <div id="hero-bg" class="bottega-hero-bg hero-bg-layer" style="background-image: url('assets/images/hero/owga-hero.jpg?v=3'); opacity: 1; z-index: 1;"></div>
         <div id="hero-bg-next" class="bottega-hero-bg hero-bg-layer" style="background-image: url(''); opacity: 0; z-index: 2;"></div>
         <div class="bottega-hero-overlay"></div>
 
@@ -136,6 +136,20 @@ window.bottegaIntroWatchdog = setTimeout(function () {
         <div class="hero-project-caption-wrap">
             <h2 id="hero-project-title" class="hero-project-title"></h2>
         </div>
+
+        <div class="hero-slider-controls">
+<button class="hero-slider-btn hero-prev-btn" onclick="navigateHeroSlide(-1)" aria-label="Previous Slide">&#8592;</button>
+<div id="hero-slider-counter" class="hero-slider-counter">01 / 06</div>
+<div id="hero-slider-dots" class="hero-slider-dots">
+<button class="hero-slider-dot active" onclick="navigateHeroTo(0)" aria-label="Slide 1"></button>
+<button class="hero-slider-dot" onclick="navigateHeroTo(1)" aria-label="Slide 2"></button>
+<button class="hero-slider-dot" onclick="navigateHeroTo(2)" aria-label="Slide 3"></button>
+<button class="hero-slider-dot" onclick="navigateHeroTo(3)" aria-label="Slide 4"></button>
+<button class="hero-slider-dot" onclick="navigateHeroTo(4)" aria-label="Slide 5"></button>
+<button class="hero-slider-dot" onclick="navigateHeroTo(5)" aria-label="Slide 6"></button>
+</div>
+<button class="hero-slider-btn hero-next-btn" onclick="navigateHeroSlide(1)" aria-label="Next Slide">&#8594;</button>
+</div>
     </section>
 </main>
 
@@ -155,8 +169,8 @@ window.bottegaIntroWatchdog = setTimeout(function () {
 
 
 
-<script id="hero-slide-data" type="application/json">[{"img": "assets/images/hero/owga-hero.jpg", "projectName": "", "hotspots": []}]</script>
-<script src="assets/js/home.js?v=16" defer></script>
+<script id="hero-slide-data" type="application/json">[{"img": "assets/images/hero/owga-hero.jpg?v=3", "projectName": "", "hotspots": []}, {"img": "assets/images/hero/atrium-lobby-hero.jpg", "projectName": "", "hotspots": []}, {"img": "assets/images/hero/arched-lounge-bar-hero.jpg", "projectName": "", "hotspots": []}, {"img": "assets/images/hero/timber-boardroom-hero.jpg", "projectName": "", "hotspots": []}, {"img": "assets/images/hero/dhanvantari-courtyard-hero.jpg", "projectName": "", "hotspots": []}, {"img": "assets/images/hero/tropical-pergola-hero.jpg", "projectName": "", "hotspots": []}]</script>
+<script src="assets/js/home.js?v=18" defer></script>
 <script src="assets/js/home-scroll.js?v=2" defer></script>
 <script src="assets/js/mobile-menu.js?v=2" defer></script>
 </body>
