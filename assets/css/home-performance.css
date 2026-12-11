@@ -102,7 +102,23 @@ html.is-intro-loading body {
     position: fixed; inset: 0; width: 100%; height: 100%;
     overflow: hidden; overscroll-behavior: none; touch-action: none;
 }
-.bottega-home-page .hero-bg-layer { will-change: opacity; transform: none; transition: opacity 2000ms ease-in-out; }
+.bottega-home-page .hero-bg-layer {
+    inset: -10px;
+    width: calc(100% + 20px);
+    height: calc(100% + 20px);
+    will-change: opacity, filter, transform;
+    filter: blur(0px);
+    transform: scale3d(1, 1, 1);
+    transform-origin: center center;
+    transition: opacity 2600ms cubic-bezier(0.37, 0, 0.63, 1), filter 2600ms cubic-bezier(0.37, 0, 0.63, 1);
+}
+.bottega-home-page .hero-bg-layer.is-ken-burns {
+    animation: heroKenBurns 9.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+@keyframes heroKenBurns {
+    from { transform: scale3d(1, 1, 1); }
+    to { transform: scale3d(1.055, 1.055, 1); }
+}
 .bottega-home-page .hero-slider-dot,
 .bottega-home-page .hero-slider-dot:hover,
 .bottega-home-page .hero-slider-dot.active {
@@ -119,4 +135,5 @@ html.is-intro-loading body {
 .bottega-home-page .hero-slider-dot.active::before { background: #fff; }
 @media (prefers-reduced-motion: reduce) {
  .bottega-home-page *:not(.hero-bg-layer):not(.hero-botanical-scene):not(#bottega-intro-loader):not(#bottega-intro-loader *), .bottega-home-page *::before, .bottega-home-page *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+ .bottega-home-page .hero-bg-layer.is-ken-burns { animation: none; }
 }

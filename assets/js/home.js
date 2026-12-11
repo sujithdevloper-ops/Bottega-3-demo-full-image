@@ -49,7 +49,7 @@
     function schedule() {
         stop();
         if (slides.length < 2 || busy || document.hidden || !inView || !introComplete) return;
-        timer = setTimeout(() => request(current + 1), Math.max(0, 6000 - (performance.now() - cycleStarted)));
+        timer = setTimeout(() => request(current + 1), Math.max(0, 7000 - (performance.now() - cycleStarted)));
     }
     async function show() {
         if (busy || wanted === current) { schedule(); return; }
@@ -62,8 +62,10 @@
             cycleStarted = performance.now();
             const old = layers[active], next = layers[1 - active];
             foliage?.set(1 - active, image, slides[target].img);
-            next.style.transition = 'none'; next.style.opacity = '0';
-            next.style.transform = 'none';
+            next.classList.remove('is-ken-burns');
+            next.style.transition = 'none';
+            next.style.opacity = '0';
+            next.style.filter = 'blur(16px)';
             next.style.backgroundImage = `url("${slides[target].img}")`;
             next.style.zIndex = '2'; old.style.zIndex = '1';
             // Keep the old image opaque beneath the new layer: never fade to a blank background.
@@ -75,14 +77,18 @@
                     clearTimeout(fallback); next.removeEventListener('transitionend', done); resolve();
                 };
                 next.addEventListener('transitionend', done);
-                // The requested non-spatial dissolve also runs with reduced motion.
-                next.style.transition = 'opacity 2000ms ease-in-out';
+                // Slow cinematic blur-to-sharp cross-dissolve with gentle Ken Burns zoom-in.
+                if (!motion.matches) next.classList.add('is-ken-burns');
+                old.style.transition = 'filter 2600ms cubic-bezier(0.37, 0, 0.63, 1)';
+                old.style.filter = 'blur(14px)';
+                next.style.transition = 'opacity 2600ms cubic-bezier(0.37, 0, 0.63, 1), filter 2600ms cubic-bezier(0.37, 0, 0.63, 1)';
                 next.style.opacity = '1';
-                // Start both photo and botanical fades in this same render frame.
+                next.style.filter = 'blur(0px)';
                 window.setHeroBranchScene?.(target);
-                fallback = setTimeout(done, 2150);
+                fallback = setTimeout(done, 2750);
             });
-            old.style.opacity = '0'; foliage?.hide(active); active = 1 - active; current = target;
+            old.style.transition = 'none'; old.style.opacity = '0'; old.style.filter = 'blur(0px)';
+            old.classList.remove('is-ken-burns'); foliage?.hide(active); active = 1 - active; current = target;
             updateControls();
             load((current + 1) % slides.length).catch(() => {});
         } catch (_) {
@@ -122,6 +128,7 @@
             // Restore the original logo pause and full architectural arch reveal.
             setTimeout(() => {
                 loader.classList.add('is-loaded');
+                if (!motion.matches) layers[0].classList.add('is-ken-burns');
                 let finishTimer;
                 const finish = event => {
                     if (event && (event.target !== loader || event.propertyName !== 'opacity')) return;

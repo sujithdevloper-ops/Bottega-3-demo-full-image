@@ -110,7 +110,7 @@ body {
    SITE HEADER & LOGO ONLY STICKY ENGINE
 ========================================================= */
 .site-header-logo-img {
-    height: 46px;
+    height: 68px;
     width: auto;
     object-fit: contain;
     display: block;
@@ -138,7 +138,7 @@ body {
 
 .site-brand.is-sticky-logo .site-header-logo-img,
 .bottega-inner-page .site-brand.is-sticky-logo .site-header-logo-img {
-    height: 32px;
+    height: 42px;
     filter: invert(0) !important;
 }
 
@@ -4325,7 +4325,7 @@ body {
 }
 
 .intro-loader-logo {
-    height: 48px;
+    height: 76px;
     width: auto;
     object-fit: contain;
     animation: introLogoReveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
